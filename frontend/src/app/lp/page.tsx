@@ -7,11 +7,12 @@ import { useRouter } from 'next/navigation'
 
 // カルーセル用バナー画像とリンク先（ユーザー画面 BannerCarousel とリンク先を揃える）
 const bannerItems = [
-  {
-    imageUrl: '/lp/images/campaign-receipt-quest-lp.webp',
-    linkUrl: 'https://receipt-quest.saitama-tsunagu.com/#tokten',
-    alt: 'たまのみ30日間無料キャンペーン（クーポンコード5959）'
-  },
+  // 30日間無料キャンペーンバナーは削除依頼により非表示
+  // {
+  //   imageUrl: '/lp/images/campaign-receipt-quest-lp.webp',
+  //   linkUrl: 'https://receipt-quest.saitama-tsunagu.com/#tokten',
+  //   alt: 'たまのみ30日間無料キャンペーン（クーポンコード5959）'
+  // },
   {
     imageUrl: '/lp/images/merchant-recruitment-lp.webp',
     linkUrl: 'https://www.tamanomi.com/lp/merchant',
